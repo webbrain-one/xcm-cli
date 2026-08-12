@@ -1,3 +1,5 @@
+
+
 # xcm-cli
 
 ## Teleport Asset
@@ -10,5 +12,5 @@ xcm-cli teleport \
       --parachain-id 1002 \
       --dest-account <dest public account> \
       --amount 10000000000000 \
-      --suri <your private key hex>
+      --suri <your secret key URI>
 ```
